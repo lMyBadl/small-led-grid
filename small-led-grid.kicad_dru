@@ -1,0 +1,126 @@
+(version 1)
+
+# JLCPCB rigid FR-4, 2-layer, 1 oz copper (standard, no-surcharge options)
+# Source: https://jlcpcb.com/capabilities/pcb-capabilities (checked Dec 2026)
+# These are fab MINIMUMS. Route with bigger defaults (net classes) when you can.
+
+# ---------- Global ----------
+# Edge: 0.2 mm for routed edges; use 0.4 mm if you panelize with V-cuts
+(rule "JLC: board edge + silk"
+	(constraint edge_clearance (min 0.2mm))
+	(constraint silk_clearance (min 0.15mm)))
+
+# ---------- Tracks ----------
+(rule "JLC: min track width"
+	(constraint track_width (min 0.1mm))
+	(condition "A.Type == 'Track'"))
+
+(rule "JLC: track to track"
+	(constraint clearance (min 0.1mm))
+	(condition "A.Type == 'Track' && B.Type == 'Track'"))
+
+(rule "JLC: pad to track"
+	(constraint clearance (min 0.1mm))
+	(condition "A.Type == 'Pad' && B.Type == 'Track'"))
+
+# ---------- Pad to pad ----------
+# copper: SMD pad to pad (different nets) 0.15 mm; drills: pad hole to pad hole 0.45 mm
+(rule "JLC: pad to pad"
+	(constraint clearance (min 0.15mm))
+	(constraint hole_to_hole (min 0.45mm))
+	(condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+# ---------- Vias ----------
+# JLC quote page: "No additional charge when the via hole >= 0.3mm and via
+# diameter >= 0.4mm. For multi-layer boards, if the via diameter >= 0.45mm,
+# the 0.2mm hole is also without an extra charge."
+# -> 2-layer no-surcharge minimum: 0.3 mm hole. Using 0.45 mm dia for margin.
+(rule "JLC: via size"
+	(constraint hole_size (min 0.3mm))
+	(constraint via_diameter (min 0.45mm))
+	(constraint annular_width (min 0.075mm))
+	(condition "A.Type == 'Via'"))
+
+(rule "JLC: via hole to via hole"
+	(constraint hole_to_hole (min 0.2mm))
+	(condition "A.Type == 'Via' && B.Type == 'Via'"))
+
+(rule "JLC: via hole to track"
+	(constraint hole_clearance (min 0.2mm))
+	(condition "A.Type == 'Via' && B.Type == 'Track'"))
+
+# ---------- Through-hole pads ----------
+# 2-layer 1 oz: absolute min 0.18 mm, recommended 0.25 mm
+(rule "JLC: PTH annular ring"
+	(constraint annular_width (min 0.18mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+(rule "JLC: PTH hole to track"
+	(constraint hole_clearance (min 0.28mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && B.Type == 'Track'"))
+
+(rule "JLC: NPTH min hole"
+	(constraint hole_size (min 0.5mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'"))
+
+# Recommended (not hard) minimum so solder mask / tin doesn't plug the hole
+(rule "JLC: PTH pad hole (recommended)"
+	(constraint hole_size (min 0.5mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X == A.Hole_Size_Y"))
+
+# Slots (oval holes): plated min width 0.5 mm on 2-layer (0.35 mm multilayer),
+# non-plated min width 1.0 mm. Slot length should be >= 2x width.
+(rule "JLC: plated slot width"
+	(constraint hole_size (min 0.5mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X != A.Hole_Size_Y"))
+
+(rule "JLC: non-plated slot width"
+	(constraint hole_size (min 1.0mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical' && A.Hole_Size_X != A.Hole_Size_Y"))
+
+(rule "JLC: NPTH to track"
+	(constraint hole_clearance (min 0.2mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical' && B.Type == 'Track'"))
+
+# ---------- Inner layers (only apply on 4+ layer boards) ----------
+(rule "JLC: inner via hole to copper"
+	(layer inner)
+	(constraint hole_clearance (min 0.2mm))
+	(condition "A.Type == 'Via'"))
+
+(rule "JLC: inner PTH hole to copper"
+	(layer inner)
+	(constraint hole_clearance (min 0.3mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+# ---------- Multilayer-only relaxations ----------
+# KiCad rules can't read the board's layer count, so uncomment this block
+# manually if you move to 4 layers (later rules override earlier ones).
+#
+# (rule "JLC 4L: min track width"
+# 	(constraint track_width (min 0.09mm))
+# 	(condition "A.Type == 'Track'"))
+#
+# (rule "JLC 4L: track to track"
+# 	(constraint clearance (min 0.09mm))
+# 	(condition "A.Type == 'Track' && B.Type == 'Track'"))
+#
+# (rule "JLC 4L: via size (0.2 mm hole free at >= 0.45 mm dia)"
+# 	(constraint hole_size (min 0.2mm))
+# 	(constraint via_diameter (min 0.45mm))
+# 	(constraint annular_width (min 0.1mm))
+# 	(condition "A.Type == 'Via'"))
+#
+# (rule "JLC 4L: plated slot width"
+# 	(constraint hole_size (min 0.35mm))
+# 	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X != A.Hole_Size_Y"))
+#
+# (rule "JLC 4L: PTH annular ring"
+# 	(constraint annular_width (min 0.15mm))
+# 	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+# ---------- Silkscreen text ----------
+(rule "JLC: silk text size"
+	(constraint text_height (min 1.0mm))
+	(constraint text_thickness (min 0.15mm))
+	(condition "A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen'"))

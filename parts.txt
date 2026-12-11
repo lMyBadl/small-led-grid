@@ -1,0 +1,34 @@
+# LCSC part numbers for this project - one per line, anything after # is a comment.
+# Add or delete a line, then run:  python scripts/sync-parts.py
+
+C5292059   # PY32F002AF15P6TU  ARM Cortex-M0+ 32 Bit 24MHz TSSOP-20 Microcontrollers
+C52675989  # CT-1608UGC-P4  5mA 2.5V~3V 520nm 120° 150mcd~350mcd Green 1.6mm x 0.8mm squ
+C54814824  # W329-10452-LC/TZ-C0603-WL/A-BA06KF-YA1102NA/W329  2mA 2.6V~2.9V 120mcd~210mcd 120° White 1.6mm x 0.8mm square 
+C26167850  # TZ-5050S2RGB-5V-I4-H1  SMD5050-4P LED Addressable, Specialty RoHS
+C41347987  # TZ-P4-1615R3G2B4IC1TS1-001  SMD-4P,1.6x1.5mm LED Addressable, Specialty RoHS
+C7420563   # ZSRGB-2012C-10A-Z4  20mA 120° Red, Green, Blue 1.4mm x 1.25mm square LED SMD-4P,
+C7420557   # ZSRGB-1608-06A-Z4  20mA 120° Red, Green, Blue 1.1mm x 0.8mm square LED 0603 LED
+C5368700   # BMI323  LGA-14 IMUs (Inertial Measurement Units) RoHS
+C1592      # CL10A105KO8NNNC  1uF ±10% 16V Ceramic Capacitor X5R 0603
+C3016255   # SCR0603F330R  100mW 330Ω 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip R
+C5140094   # SCR0603F470R  100mW 470Ω 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip R
+C3016261   # SCR0603F680R  100mW 680Ω 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip R
+C49652963  # GR0603F1K2T5G00  1.2kΩ 100mW 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip 
+C3016318   # SCR0603F4K7  100mW 4.7kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip 
+C49652949  # GR0603F10KT5G00  10kΩ 100mW 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip R
+C6119842   # CGA0603X5R106K100JT  10uF ±10% 10V Ceramic Capacitor X5R 0603
+C54824948  # 2F01MC104X3K9D0  100nF X7R ±10% 50V 0603 Ceramic Capacitors RoHS
+C55271236  # ES411X-10XX-45X-16-B  Without Bracket 4.5mm 1.6N 12V 4.5mm Round Button Surface Mo
+C22435633  # SS12D07VG4  Slide Switch SPDT Through Hole Rectangular Columnar 8.7mm
+C2906994   # FRC0603F1500TS  150Ω ±1% 100mW 0603 Thick Film Resistor
+C42400240  # HYCW579-USBC06-650B  USB-C (USB TYPE-C) Receptacle Connector 6 Position Surface M
+C55597099  # GM1640MX(GMIC)  2.8V~5.5V 1MHz 50mA 200mA SSOP-28 Display Drivers
+C967633    # LSM6DS3TR-C  LGA-14(2.5x3) IMUs (Inertial Measurement Units) RoHS
+C2934885   # ESD5451N  15VC Clamp 5A Ipp ESD DIODE DFN1006-2
+C54920932  # HRC0603F5101ENTN  100mW 5.1kΩ 50V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip 
+C18723546  # 24C32BN(XBLW)  32Kbit 1MHz I2C SOP-8 Memory RoHS
+C51026336  # SN74HC595D280  2V~5.5V 1 Serial-to-Serial or Parallel SOP-16 Shift Register
+C3016185   # SCR0603F0R  100mW 0Ω 75V Thick Film Resistor ±1% 0603 Chip Resistor - Su
+C52675987  # CT-1608URC-P4  5mA 1.7V~2.4V 625nm 120° 70mcd~200mcd Red 1.6mm x 0.8mm squa
+C965807    # XL-1608UBC-04  Blue 470nm LED Indication - Discrete 3.3V 0603
+C54920883

@@ -1,0 +1,143 @@
+(footprint "LED-ARRAY-SMD_4P-L1.6-W1.5-BR-1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -1.5 0)
+		(layer "F.SilkS")
+		(uuid "2ec7d803-c075-40cf-8cec-bdd31bab2d60")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED-ARRAY-SMD_4P-L1.6-W1.5-BR-1"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(uuid "5720ed10-8123-4011-a80f-84cfdaef00a0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "823222eb-8390-45a9-998e-60110a3fa6b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1d7b3f1e-4ec1-4535-9b19-d852f56b1a9a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C41347987"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e77ca13b-c3b1-4218-8ba1-6a2d831a0a66")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 1.55 0.5)
+		(end 1.65 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "152c5d77-ff44-4c7c-9bf9-615f5c3a2461")
+	)
+	(fp_rect
+		(start -0.8 -0.75)
+		(end 0.8 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d6e1f235-d0ce-4e88-b727-c6a7121dd84e")
+	)
+	(fp_rect
+		(start -1.45 -1.05)
+		(end 1.45 1.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5de117af-6d02-4f16-8e76-d7937a16dcec")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "deae92c7-a6f6-47c1-a3d8-93650931f484")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0.8 0.5)
+		(size 0.8 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "03e54bbc-6462-4180-a08d-73f159f7b869")
+	)
+	(pad "2" smd rect
+		(at 0.8 -0.5)
+		(size 0.8 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f995ea7c-bb6c-4d2e-bc24-51e8a898df8f")
+	)
+	(pad "3" smd rect
+		(at -0.8 0.5)
+		(size 0.8 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "90b4c0fb-c28b-4b75-ba04-68e8a928b1a1")
+	)
+	(pad "4" smd rect
+		(at -0.8 -0.5)
+		(size 0.8 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "69ee1b3e-4264-4166-92e5-ddd284db8275")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/small-led-lcsc.3dshapes/LED-ARRAY-SMD_4P-L1.6-W1.5-BR-1.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,269 @@
+(footprint "USB-C-SMD_HYCW579-USBC06-650B"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 6.75 3.75 0)
+		(layer "F.SilkS")
+		(uuid "25b179fe-2eac-40ba-b7b3-4a487b05a9db")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "USB-C-SMD_HYCW579-USBC06-650B"
+		(at 0 1.75 0)
+		(layer "F.Fab")
+		(uuid "1b203dfb-30c8-46c8-90ce-6a2eee1746e7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b54e9b76-ab55-4500-bc50-c28a3ee96a9b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "adca7f5e-136f-4cbc-8a50-e4ba7d2c93cd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C42400240"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c3675eb-0b1d-4783-8f20-e8fcfc5f8e09")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.47 0.92)
+		(end -4.47 -0.82)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "98b6838a-5e15-43e5-af25-89d15b27ac2f")
+	)
+	(fp_line
+		(start -4.47 2.98)
+		(end -4.47 4.75)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "05f6f0ae-3528-4a44-b94d-903e75f5fc3c")
+	)
+	(fp_line
+		(start -4.47 4.75)
+		(end 4.47 4.75)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8411a43-607e-4e04-9ce6-87f26e6d62e3")
+	)
+	(fp_line
+		(start -3.74 -2.05)
+		(end -4.34 -2.05)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "45b9e884-9823-4499-8fc3-22d22835276d")
+	)
+	(fp_line
+		(start -3.74 -2.05)
+		(end -3.38 -2.05)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "09d20b41-ef91-4a90-9b1b-246d61762c23")
+	)
+	(fp_line
+		(start 3.38 -2.05)
+		(end 3.74 -2.05)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "735e24e0-55ef-4b88-95c1-32ba4211070d")
+	)
+	(fp_line
+		(start 3.74 -2.05)
+		(end 4.34 -2.05)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7da0045a-c07d-4ea5-a2a2-5c0e2e4a2e0d")
+	)
+	(fp_line
+		(start 4.47 0.92)
+		(end 4.47 -0.82)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "93f0ebf2-bc70-4d76-b056-12086a989c07")
+	)
+	(fp_line
+		(start 4.47 4.75)
+		(end 4.47 2.98)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8b845f6c-bf49-4496-9a7d-46e111b4f205")
+	)
+	(fp_circle
+		(center 5.7 -2.63)
+		(end 5.73 -2.63)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "94edfb82-edb9-4cc8-83f4-18ce889c9789")
+	)
+	(fp_rect
+		(start -4.47 -2.06)
+		(end 4.47 4.74)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3f63d024-23c6-4407-a6d5-f15bd2e57ad3")
+	)
+	(fp_rect
+		(start -6.8 -2.9)
+		(end 6.8 5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d926731f-be8c-4031-8674-47df4a980cf8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d87fb660-95ad-4472-9c1d-6acd6889fc37")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "7" smd rect
+		(at 5.55 -1.65 90)
+		(size 1.2 1.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9a7efe32-17e5-4c81-bea0-20e01429a4cb")
+	)
+	(pad "8" smd rect
+		(at 5.54 1.95 90)
+		(size 1.6 1.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e0bed880-6d2e-453c-a17f-d041f32a58c3")
+	)
+	(pad "9" smd rect
+		(at -5.55 1.95 90)
+		(size 1.6 1.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3e60f9dc-2c5e-486e-b0e0-90206984639b")
+	)
+	(pad "10" smd rect
+		(at -5.55 -1.65 90)
+		(size 1.2 1.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6b0a10d6-176c-4762-bf55-fdd7a32f275c")
+	)
+	(pad "A5" smd rect
+		(at -0.5 -1.95)
+		(size 0.8 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0481ebdb-f5c5-4b30-84d4-2b59856905d3")
+	)
+	(pad "A9" smd rect
+		(at 1.52 -1.95)
+		(size 0.8 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "62960a0c-f479-40a0-885a-dce376971e2b")
+	)
+	(pad "A12" smd rect
+		(at 2.75 -1.95)
+		(size 0.8 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e724bcb5-18b5-4efc-a658-d26ae631c0b1")
+	)
+	(pad "B5" smd rect
+		(at 0.5 -1.95)
+		(size 0.8 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a6c5477f-4cb9-4322-b026-820223ed45c9")
+	)
+	(pad "B9" smd rect
+		(at -1.52 -1.95)
+		(size 0.8 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a1a90ff9-3c40-4601-83e7-4fe9412183fc")
+	)
+	(pad "B12" smd rect
+		(at -2.75 -1.95)
+		(size 0.8 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "06191b13-bd0c-471b-8696-ee567f586f3b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/small-led-lcsc.3dshapes/USB-C-SMD_HYCW579-USBC06-650B.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

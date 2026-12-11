@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "small-led-lcsc") (type "KiCad") (uri "${KIPRJMOD}/libraries/small-led-lcsc.pretty") (options "") (descr ""))
+)

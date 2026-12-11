@@ -1,0 +1,219 @@
+(footprint "SW-TH_SS12D07VG4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.25 0)
+		(layer "F.SilkS")
+		(uuid "03139878-3f99-4f4e-9eb3-83353b333095")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW-TH_SS12D07VG4"
+		(at 0 1.25 0)
+		(layer "F.Fab")
+		(uuid "0c4e53ee-3aca-41ff-8bdf-b0920cab7d6d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "daded2e7-4970-4577-8ac9-3db4a351dafb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a248abe8-c5b5-48df-924f-27d154b5024e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C22435633"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de8d387a-8739-4405-8c41-874ece2f77f9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.4 -2.3)
+		(end -4.4 -1.71)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f3bd0f7-2a68-4d7c-b717-47bf67d9cb7d")
+	)
+	(fp_line
+		(start -4.4 1.71)
+		(end -4.4 2.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5d041485-3a44-455c-8fa5-ce550611c618")
+	)
+	(fp_line
+		(start 4.4 -2.3)
+		(end -4.4 -2.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3aa88ab1-c8fc-4000-85e9-b8c56e882039")
+	)
+	(fp_line
+		(start 4.4 -2.3)
+		(end 4.4 -1.71)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d911550c-f89f-48a5-a750-761114310b33")
+	)
+	(fp_line
+		(start 4.4 1.71)
+		(end 4.4 2.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7e72ef07-5aac-448f-82dc-2ddf9171bb34")
+	)
+	(fp_line
+		(start 4.4 2.3)
+		(end -4.4 2.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f8aa094a-b6fc-4d95-bc8b-10dc47c38b02")
+	)
+	(fp_circle
+		(center -4.35 2.2)
+		(end -4.32 2.2)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c8d1a3a2-181b-4b38-aecc-709faeec702d")
+	)
+	(fp_rect
+		(start -4.35 -2.2)
+		(end 4.35 2.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ec994f38-3f0e-436b-a7bc-92e6b5cfa10f")
+	)
+	(fp_rect
+		(start -5.4 -2.45)
+		(end 5.4 2.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "85b7f339-1f74-4845-8fae-e40f8ae6b17c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ab96f43e-a9bd-47d2-993f-a879e3f8380f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at -2 0 180)
+		(size 1.6 1.6)
+		(drill 0.999998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a4d714d1-5fd8-4259-9d6b-487075311706")
+	)
+	(pad "2" thru_hole oval
+		(at 0 0 180)
+		(size 1.6 1.6)
+		(drill 0.999998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f5ab793f-bff0-4351-b038-6b0f8783d50c")
+	)
+	(pad "3" thru_hole oval
+		(at 2 0 180)
+		(size 1.6 1.6)
+		(drill 0.999998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "41186f88-cf87-4f8c-a2e5-26ddec9378e1")
+	)
+	(pad "4" thru_hole oval
+		(at 4.15 0 270)
+		(size 3 2)
+		(drill oval 1.799996 0.999998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8db93980-86a4-4f34-8518-aeaaad81a5dc")
+	)
+	(pad "5" thru_hole oval
+		(at -4.15 0 270)
+		(size 3 2)
+		(drill oval 1.799996 0.999998)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7ecf9c2b-30f8-4db2-99da-df61df869e2a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/small-led-lcsc.3dshapes/SW-TH_SS12D07VG4.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 180)
+		)
+	)
+)
