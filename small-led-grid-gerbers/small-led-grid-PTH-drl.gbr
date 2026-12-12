@@ -1,0 +1,39 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
+%TF.CreationDate,2026-12-11T21:35:01-05:00*%
+%TF.ProjectId,small-led-grid,736d616c-6c2d-46c6-9564-2d677269642e,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Plated,1,2,PTH,Mixed*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-11 21:35:01*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,ViaDrill*%
+%ADD10C,0.300000*%
+%TD*%
+G04 aperture for slot hole*
+%TA.AperFunction,ComponentDrill*%
+%ADD11C,0.999998*%
+%TD*%
+%TA.AperFunction,ComponentDrill*%
+%ADD12C,0.999998*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X118900000Y-65200000D03*
+X120100000Y-65200000D03*
+%TO.C,SW2*%
+D11*
+X119850000Y-109399999D02*
+X119850000Y-108600001D01*
+D12*
+X122000000Y-109000000D03*
+X124000000Y-109000000D03*
+X126000000Y-109000000D03*
+D11*
+X128150000Y-109399999D02*
+X128150000Y-108600001D01*
+M02*

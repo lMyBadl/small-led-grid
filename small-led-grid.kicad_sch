@@ -781,6 +781,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "small-led-lcsc:24C32BN"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -6444,8 +6559,8 @@
 		(uuid "9601f563-206d-469b-8c4b-64b6d2d0f2dc")
 	)
 	(rectangle
-		(start 15.24 48.26)
-		(end 85.09 96.52)
+		(start 16.51 48.26)
+		(end 86.36 96.52)
 		(stroke
 			(width 0.25)
 			(type solid)
@@ -6481,7 +6596,7 @@
 	)
 	(text "MCU"
 		(exclude_from_sim no)
-		(at 21.59 52.07 0)
+		(at 22.86 52.07 0)
 		(effects
 			(font
 				(face "KiCad Font")
@@ -6684,6 +6799,12 @@
 		(uuid "4ab48ba1-4c93-4fc7-80ff-5d71234f85c2")
 	)
 	(junction
+		(at 53.34 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4bbd2b58-baef-4bd2-894a-540639b5e787")
+	)
+	(junction
 		(at 80.01 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6766,6 +6887,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "99bb591f-8b2c-4143-bcd4-6fcd3981ae62")
+	)
+	(junction
+		(at 20.32 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a7ab536-406f-49dc-a3d7-48e33094afe8")
 	)
 	(junction
 		(at 74.93 80.01)
@@ -7159,7 +7286,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 25.4) (xy 71.12 25.4)
+			(xy 46.99 25.4) (xy 53.34 25.4)
 		)
 		(stroke
 			(width 0)
@@ -7286,6 +7413,16 @@
 			(type default)
 		)
 		(uuid "68259450-cae0-4fd3-bae9-5ec1d2ac000c")
+	)
+	(wire
+		(pts
+			(xy 20.32 25.4) (xy 24.13 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a16b0b8-fddf-4c52-a7e6-f0c22299004f")
 	)
 	(wire
 		(pts
@@ -7529,7 +7666,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 77.47) (xy 19.05 80.01)
+			(xy 20.32 77.47) (xy 20.32 80.01)
 		)
 		(stroke
 			(width 0)
@@ -7649,7 +7786,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 67.31) (xy 19.05 64.77)
+			(xy 20.32 67.31) (xy 20.32 64.77)
 		)
 		(stroke
 			(width 0)
@@ -7749,7 +7886,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 64.77) (xy 30.48 64.77)
+			(xy 20.32 64.77) (xy 30.48 64.77)
 		)
 		(stroke
 			(width 0)
@@ -7839,7 +7976,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 25.4) (xy 24.13 25.4)
+			(xy 19.05 25.4) (xy 20.32 25.4)
 		)
 		(stroke
 			(width 0)
@@ -7906,6 +8043,16 @@
 			(type default)
 		)
 		(uuid "e1fb913f-a367-4834-9083-aef46bc5fee6")
+	)
+	(wire
+		(pts
+			(xy 53.34 25.4) (xy 71.12 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e26e980e-a520-40d0-97c4-b7d1bf48daa3")
 	)
 	(wire
 		(pts
@@ -8029,7 +8176,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 80.01) (xy 27.94 80.01)
+			(xy 20.32 80.01) (xy 27.94 80.01)
 		)
 		(stroke
 			(width 0)
@@ -8067,16 +8214,6 @@
 			(justify right bottom)
 		)
 		(uuid "08a2670d-aa01-4cba-9f83-32a8d8085f86")
-	)
-	(label "LED13"
-		(at 215.9 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0f7518de-26a9-4198-8504-cdd5ced965db")
 	)
 	(label "NRST"
 		(at 41.91 173.99 0)
@@ -8118,16 +8255,6 @@
 		)
 		(uuid "11b7d897-1801-478e-8fe7-e624ed45097f")
 	)
-	(label "LED9"
-		(at 215.9 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "13e6050e-aac8-4b3e-8d5d-866c9bb1f376")
-	)
 	(label "PWM"
 		(at 246.38 63.5 180)
 		(effects
@@ -8158,16 +8285,6 @@
 			(justify right bottom)
 		)
 		(uuid "1a2ecd47-c5aa-46b1-8139-0459d98adc15")
-	)
-	(label "LED12"
-		(at 215.9 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1d2d041f-8c70-455d-988b-be5da128187a")
 	)
 	(label "SPI_SCK"
 		(at 246.38 53.34 180)
@@ -8219,26 +8336,6 @@
 		)
 		(uuid "29966368-ae27-4dcd-aa0f-2f3cb26442d0")
 	)
-	(label "LED20"
-		(at 266.7 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "299767a2-eadb-4db5-8c84-28d5854f1fc0")
-	)
-	(label "LED10"
-		(at 215.9 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "31cfe667-a155-4aa4-a29e-072dc1d32dda")
-	)
 	(label "LED9"
 		(at 213.36 106.68 0)
 		(effects
@@ -8268,6 +8365,16 @@
 			(justify left bottom)
 		)
 		(uuid "3adfe6af-ac70-43f0-b10d-760a2b22a080")
+	)
+	(label "LED9"
+		(at 215.9 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b91ecb2-c73f-43d7-9e96-102996b9384c")
 	)
 	(label "LED11"
 		(at 233.68 106.68 0)
@@ -8359,6 +8466,16 @@
 		)
 		(uuid "55eacb5b-4dcf-4f36-8485-00cd70104e99")
 	)
+	(label "LED23"
+		(at 266.7 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56da3ef5-c260-445d-a9d3-caeb0de20cca")
+	)
 	(label "LED12"
 		(at 243.84 106.68 0)
 		(effects
@@ -8369,15 +8486,15 @@
 		)
 		(uuid "56febd46-3b56-4ac8-8005-16ea24cb7989")
 	)
-	(label "LED18"
-		(at 266.7 53.34 0)
+	(label "LED12"
+		(at 215.9 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "5f95d95a-bd99-48eb-9d6f-e4c5e25c8bd9")
+		(uuid "60b67d97-7f86-41c0-b1a8-8b23775689b9")
 	)
 	(label "LED0"
 		(at 127 130.81 0)
@@ -8389,15 +8506,25 @@
 		)
 		(uuid "62a1e5df-8c2e-4548-ade9-9bbe2b096c2c")
 	)
-	(label "LED19"
-		(at 266.7 55.88 0)
+	(label "LED20"
+		(at 266.7 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "6a58c5cb-d118-4c7f-8ed7-56197d838855")
+		(uuid "6943d75f-3b12-4e16-9066-1c8bd3fc0883")
+	)
+	(label "LED16"
+		(at 266.7 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6afd042b-1ce8-4fa3-a3bc-71148956d4e9")
 	)
 	(label "LED21"
 		(at 266.7 60.96 0)
@@ -8408,6 +8535,16 @@
 			(justify left bottom)
 		)
 		(uuid "6c6cb8b1-7aea-4690-9b00-1458808829fc")
+	)
+	(label "LED17"
+		(at 266.7 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6e5ff722-e3e7-400f-93c0-b64c8690917f")
 	)
 	(label "LED14"
 		(at 264.16 106.68 0)
@@ -8429,6 +8566,16 @@
 		)
 		(uuid "72254f5e-c0e5-44a4-b7b5-cfbad600e0d0")
 	)
+	(label "LED8"
+		(at 215.9 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "724966d9-d14c-423e-b5b9-c318d17da5f3")
+	)
 	(label "I2C_SCL"
 		(at 40.64 132.08 0)
 		(effects
@@ -8438,16 +8585,6 @@
 			(justify left bottom)
 		)
 		(uuid "73f33afd-652e-4d5e-81dc-5dc5e95494f1")
-	)
-	(label "LED11"
-		(at 215.9 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7a0d6aca-138c-49c7-9031-e5280fd62302")
 	)
 	(label "LED3"
 		(at 66.04 69.85 0)
@@ -8530,16 +8667,6 @@
 		)
 		(uuid "9303c6e3-581e-4df0-a795-a9e419b572f6")
 	)
-	(label "LED22"
-		(at 266.7 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "99d8d281-c728-4eec-b71e-19b6ee74a520")
-	)
 	(label "NRST"
 		(at 97.79 85.09 180)
 		(effects
@@ -8570,15 +8697,25 @@
 		)
 		(uuid "a63575d4-3667-4e78-9bd3-a2b3cb1c4247")
 	)
-	(label "LED17"
-		(at 266.7 50.8 0)
+	(label "LED18"
+		(at 266.7 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "af5945da-4231-4559-8d84-1fa45105e13f")
+		(uuid "a954fbf7-5127-4d51-94aa-684ef3774d8a")
+	)
+	(label "LED13"
+		(at 215.9 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aa4f6f09-c0ba-4776-ab7c-85175d0e62a2")
 	)
 	(label "LED22"
 		(at 264.16 135.89 0)
@@ -8620,6 +8757,16 @@
 		)
 		(uuid "c2364554-4496-4488-b0f8-b39119c042bc")
 	)
+	(label "LED22"
+		(at 266.7 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbe88c3d-89c2-4c31-8644-ba694aea9c14")
+	)
 	(label "LED20"
 		(at 243.84 135.89 0)
 		(effects
@@ -8639,6 +8786,16 @@
 			(justify right bottom)
 		)
 		(uuid "d589058f-88df-4102-8017-bcb1565f7942")
+	)
+	(label "LED11"
+		(at 215.9 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd93c544-f2c4-48c4-ac85-61bf3c382f8d")
 	)
 	(label "LED18"
 		(at 223.52 135.89 0)
@@ -8669,16 +8826,6 @@
 			(justify left bottom)
 		)
 		(uuid "e463b293-4897-49a5-ac1d-8662ea0f3047")
-	)
-	(label "LED8"
-		(at 215.9 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e496fbd2-3c72-41e1-b9f2-ee8940e240dc")
 	)
 	(label "SWDIO"
 		(at 30.48 57.15 180)
@@ -8741,6 +8888,16 @@
 		)
 		(uuid "eb90c0e9-cc99-4cee-a830-40fbbd092ce8")
 	)
+	(label "LED10"
+		(at 215.9 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed12ec29-4bb3-42a1-9a78-fc1379d1f5bb")
+	)
 	(label "LED17"
 		(at 213.36 135.89 0)
 		(effects
@@ -8781,15 +8938,15 @@
 		)
 		(uuid "f297d783-499c-4a25-aa52-1e393cfddaa1")
 	)
-	(label "LED23"
-		(at 266.7 66.04 0)
+	(label "LED19"
+		(at 266.7 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "f4fe3460-45d4-4f10-93c4-85d9e5a6c608")
+		(uuid "f8df6a9e-c272-4c12-94d7-992b22ddd2f1")
 	)
 	(label "I2C_SCL"
 		(at 30.48 74.93 180)
@@ -8810,16 +8967,6 @@
 			(justify left bottom)
 		)
 		(uuid "fa279b2b-b09a-4980-b23f-a8e521ab800b")
-	)
-	(label "LED16"
-		(at 266.7 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fa4b3b91-38ac-4a3b-9ce6-fedb5288bf2d")
 	)
 	(label "LED6"
 		(at 187.96 130.81 0)
@@ -11350,6 +11497,83 @@
 			(project "small-led-grid"
 				(path "/3b318990-90ec-4cb6-a157-98859c720756"
 					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 20.32 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "251b9581-9644-4f42-9a53-dea2c118b329")
+		(property "Reference" "#FLG02"
+			(at 20.32 23.495 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 20.32 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 20.32 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "99497afc-870e-4f3c-b3ab-8c18e460e1ac")
+		)
+		(instances
+			(project "small-led-grid"
+				(path "/3b318990-90ec-4cb6-a157-98859c720756"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -15667,7 +15891,7 @@
 	)
 	(symbol
 		(lib_id "small-led-lcsc:GR0603F10KT5G00")
-		(at 19.05 72.39 90)
+		(at 20.32 72.39 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15677,7 +15901,7 @@
 		(dnp no)
 		(uuid "69b3c5b7-659a-45e6-ac08-06ace3237246")
 		(property "Reference" "R1"
-			(at 16.764 72.39 0)
+			(at 18.034 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15687,7 +15911,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 19.05 72.39 0)
+			(at 20.32 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15697,7 +15921,7 @@
 			)
 		)
 		(property "Footprint" "small-led-lcsc:R0603"
-			(at 26.67 72.39 0)
+			(at 27.94 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15708,7 +15932,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c3fe41080cc311a09e2390c2e42d8ed5.pdf?productCode=C49652949"
-			(at 49.53 72.39 0)
+			(at 50.8 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15719,7 +15943,7 @@
 			)
 		)
 		(property "Description" "10kΩ 100mW 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount"
-			(at 46.99 72.39 0)
+			(at 48.26 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15730,7 +15954,7 @@
 			)
 		)
 		(property "Manufacturer" "GiantOhm"
-			(at 29.21 72.39 0)
+			(at 30.48 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15741,7 +15965,7 @@
 			)
 		)
 		(property "MPN" "GR0603F10KT5G00"
-			(at 31.75 72.39 0)
+			(at 33.02 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15752,7 +15976,7 @@
 			)
 		)
 		(property "LCSC Part" "C49652949"
-			(at 52.07 72.39 0)
+			(at 53.34 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15763,7 +15987,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 44.45 72.39 0)
+			(at 45.72 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15774,7 +15998,7 @@
 			)
 		)
 		(property "Power" "100mW"
-			(at 36.83 72.39 0)
+			(at 38.1 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15785,7 +16009,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 34.29 72.39 0)
+			(at 35.56 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15796,7 +16020,7 @@
 			)
 		)
 		(property "Voltage" "75V"
-			(at 39.37 72.39 0)
+			(at 40.64 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15807,7 +16031,7 @@
 			)
 		)
 		(property "Tempco" "±100ppm/℃"
-			(at 41.91 72.39 0)
+			(at 43.18 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24455,6 +24679,83 @@
 			(project "small-led-grid"
 				(path "/3b318990-90ec-4cb6-a157-98859c720756"
 					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 53.34 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d625cc8e-58cd-42f5-8aec-0aa10164afee")
+		(property "Reference" "#FLG01"
+			(at 53.34 23.495 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 53.34 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 53.34 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "42b13f1f-087c-4bdc-a6c1-5a977c09bbd4")
+		)
+		(instances
+			(project "small-led-grid"
+				(path "/3b318990-90ec-4cb6-a157-98859c720756"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)

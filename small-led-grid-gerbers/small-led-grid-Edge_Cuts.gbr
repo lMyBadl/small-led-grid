@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
+%TF.CreationDate,2026-12-11T21:34:58-05:00*%
+%TF.ProjectId,small-led-grid,736d616c-6c2d-46c6-9564-2d677269642e,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-11 21:34:58*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X98000000Y-58000000D02*
+X187000000Y-58000000D01*
+X187000000Y-114000000D01*
+X98000000Y-114000000D01*
+X98000000Y-58000000D01*
+M02*

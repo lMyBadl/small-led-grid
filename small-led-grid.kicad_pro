@@ -519,6 +519,22 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "LED",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": ""
+      },
+      {
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.4,
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -526,13 +542,22 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "LED",
+        "pattern": "*LED*"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "small-led-grid-gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -669,7 +694,7 @@
         "uuid": "3b318990-90ec-4cb6-a157-98859c720756"
       }
     ],
-    "used_designators": "#PWR1-56,C1-11,D1-26,J1-2,R1-38,SW1-2,U1-5",
+    "used_designators": "#FLG1-2,#PWR1-56,C1-11,D1-26,J1-2,R1-38,SW1-2,U1-5",
     "variants": []
   },
   "sheets": [
