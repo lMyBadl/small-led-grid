@@ -21,11 +21,11 @@
 	(condition "A.Type == 'Track'"))
 
 (rule "JLC: track to track"
-	(constraint clearance (min 0.1mm))
+	(constraint clearance (min 0.2mm))
 	(condition "A.Type == 'Track' && B.Type == 'Track'"))
 
 (rule "JLC: pad to track"
-	(constraint clearance (min 0.1mm))
+	(constraint clearance (min 0.2mm))
 	(condition "A.Type == 'Pad' && B.Type == 'Track'"))
 
 # ---------- Pad to pad ----------
