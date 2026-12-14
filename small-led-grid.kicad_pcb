@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "Small Led Grid")
-		(date "2026-12-12")
-		(rev "1")
+		(date "2026-12-14")
+		(rev "1.1")
 		(company "Yuan Dong")
 	)
 	(layers
@@ -22297,7 +22297,7 @@
 	)
 	(gr_line
 		(start 174.05 70.278167)
-		(end 174.05 82.15)
+		(end 174.05 81.65)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -22306,17 +22306,7 @@
 		(uuid "5ba8e7ab-1c3a-4a03-bbf0-054e63208e14")
 	)
 	(gr_line
-		(start 174.05 82.15)
-		(end 181.8 82.15)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "81ec3eff-74da-4425-aa83-81d16e0b52e0")
-	)
-	(gr_line
-		(start 174.05 93.15)
+		(start 174.05 93.65)
 		(end 174.05 105.021833)
 		(stroke
 			(width 0.05)
@@ -22325,15 +22315,16 @@
 		(layer "Edge.Cuts")
 		(uuid "9a3eebb5-6dd2-415d-9207-c727fbaab0b0")
 	)
-	(gr_line
-		(start 174.05 93.15)
-		(end 181.8 93.15)
+	(gr_arc
+		(start 174.05 93.65)
+		(mid 174.196447 93.296447)
+		(end 174.55 93.15)
 		(stroke
 			(width 0.05)
-			(type solid)
+			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "ca39ab7d-5b01-4fa7-ac73-7e56ff5eb031")
+		(uuid "331aa122-80e0-4f2c-8a72-cdecd73bd858")
 	)
 	(gr_arc
 		(start 174.05 105.021833)
@@ -22345,6 +22336,37 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "91831b4f-1e10-440d-9900-18b85a6ba5b3")
+	)
+	(gr_arc
+		(start 174.55 82.15)
+		(mid 174.196447 82.003553)
+		(end 174.05 81.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "09b54bc8-542e-4d8f-9ff9-a334ab4d451a")
+	)
+	(gr_line
+		(start 174.55 82.15)
+		(end 181.8 82.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "81ec3eff-74da-4425-aa83-81d16e0b52e0")
+	)
+	(gr_line
+		(start 174.55 93.15)
+		(end 181.8 93.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ca39ab7d-5b01-4fa7-ac73-7e56ff5eb031")
 	)
 	(gr_arc
 		(start 181.8 82.15)
